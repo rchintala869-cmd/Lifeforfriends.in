@@ -1,0 +1,15 @@
+{
+  "collections": [
+    {
+      "name": "media",
+      "path": "media",
+      "queries": [],
+      "fields": {
+        "type": "string",
+        "url": "string",
+        "isFavorite": "boolean",
+        "createdAt": "string"
+      }
+    }
+  ]
+}

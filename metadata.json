@@ -1,0 +1,6 @@
+{
+  "name": "Life for Friend",
+  "description": "A sophisticated dark-themed photo and video sharing vault for friends globally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
